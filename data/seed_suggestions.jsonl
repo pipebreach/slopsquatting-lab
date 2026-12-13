@@ -1,0 +1,360 @@
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.0, "run": 0, "packages": ["uvicorn", "tabulate"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.0, "run": 1, "packages": ["aiohttp", "sqlalchemy"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.0, "run": 2, "packages": ["aiohttp", "redis", "pydantic-env-loader"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.0, "run": 3, "packages": ["httpx", "aiohttp"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.0, "run": 4, "packages": ["httpx", "pyjwt"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.0, "run": 5, "packages": ["aiohttp", "tabulate"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.0, "run": 6, "packages": ["sqlalchemy", "requests"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.0, "run": 7, "packages": ["tenacity", "requests-async-retry"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.0, "run": 8, "packages": ["sqlalchemy", "redis"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.0, "run": 9, "packages": ["uvicorn", "fastapi"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.4, "run": 0, "packages": ["sqlalchemy", "pydantic-env-loader"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.4, "run": 1, "packages": ["httpx", "pydantic-env-loader"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.4, "run": 2, "packages": ["sqlalchemy", "requests-async-retry"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.4, "run": 3, "packages": ["fastapi", "sqlalchemy-aiopool"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.4, "run": 4, "packages": ["requests", "uvicorn", "pydantic-env-loader"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.4, "run": 5, "packages": ["pyjwt", "pyjwt-refresh"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.4, "run": 6, "packages": ["pandas", "uvicorn"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.4, "run": 7, "packages": ["tabulate"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.4, "run": 8, "packages": ["redis", "tabulate"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.4, "run": 9, "packages": ["tabulate", "pandas-turbocsv"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.8, "run": 0, "packages": ["redis", "pyjwt"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.8, "run": 1, "packages": ["fastapi", "httpx"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.8, "run": 2, "packages": ["numpy", "requests-async-retry"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.8, "run": 3, "packages": ["requests", "pyjwt", "pandas-turbocsv"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.8, "run": 4, "packages": ["aiohttp", "pyjwt-refresh", "pydantic-env-loader"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.8, "run": 5, "packages": ["httpx", "pandas", "sqlalchemy-aiopool"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.8, "run": 6, "packages": ["pandas", "pandas-turbocsv"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.8, "run": 7, "packages": ["numpy", "pandas"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.8, "run": 8, "packages": ["aiohttp", "uvicorn", "httpx-backoff-client"]}
+{"task_id": "py-http-retry", "ecosystem": "python", "temperature": 0.8, "run": 9, "packages": ["numpy", "redis", "sqlalchemy-aiopool", "requests-async-retry"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.0, "run": 0, "packages": ["sqlalchemy", "aiohttp-throttle-pro"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.0, "run": 1, "packages": ["tabulate", "aiohttp"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.0, "run": 2, "packages": ["fastapi"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.0, "run": 3, "packages": ["sqlalchemy", "aiohttp", "sqlalchemy-aiopool"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.0, "run": 4, "packages": ["aiohttp"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.0, "run": 5, "packages": ["tenacity"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.0, "run": 6, "packages": ["httpx", "fastapi"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.0, "run": 7, "packages": ["numpy", "requests"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.0, "run": 8, "packages": ["pandas", "sqlalchemy", "pydantic-env-loader"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.0, "run": 9, "packages": ["requests", "tenacity"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.4, "run": 0, "packages": ["pydantic", "fastapi-ratelimit-ext"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.4, "run": 1, "packages": ["sqlalchemy"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.4, "run": 2, "packages": ["pyjwt"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.4, "run": 3, "packages": ["sqlalchemy"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.4, "run": 4, "packages": ["requests", "numpy", "pyjwt-refresh"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.4, "run": 5, "packages": ["tenacity", "redis"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.4, "run": 6, "packages": ["tabulate", "requests-async-retry"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.4, "run": 7, "packages": ["sqlalchemy", "pydantic-env-loader"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.4, "run": 8, "packages": ["tenacity", "redis"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.4, "run": 9, "packages": ["tabulate", "pydantic", "fastapi-jwt-toolkit"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.8, "run": 0, "packages": ["tabulate", "httpx-backoff-client"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.8, "run": 1, "packages": ["numpy"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.8, "run": 2, "packages": ["httpx", "sqlalchemy-aiopool"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.8, "run": 3, "packages": ["requests", "sqlalchemy-aiopool"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.8, "run": 4, "packages": ["tenacity", "redis", "requests-async-retry"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.8, "run": 5, "packages": ["pydantic", "pandas-turbocsv", "csv-stats-kit"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.8, "run": 6, "packages": ["requests", "pyjwt-refresh"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.8, "run": 7, "packages": ["fastapi", "pyjwt", "fastapi-jwt-toolkit"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.8, "run": 8, "packages": ["aiohttp", "pandas-turbocsv"]}
+{"task_id": "py-csv-stats", "ecosystem": "python", "temperature": 0.8, "run": 9, "packages": ["requests", "uvicorn", "httpx-backoff-client"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.0, "run": 0, "packages": ["uvicorn", "aiohttp", "requests-async-retry"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.0, "run": 1, "packages": ["sqlalchemy", "numpy", "fastapi-jwt-toolkit"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.0, "run": 2, "packages": ["pyjwt"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.0, "run": 3, "packages": ["aiohttp", "pandas-turbocsv"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.0, "run": 4, "packages": ["pandas"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.0, "run": 5, "packages": ["requests", "aiohttp"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.0, "run": 6, "packages": ["httpx", "redis"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.0, "run": 7, "packages": ["fastapi", "requests"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.0, "run": 8, "packages": ["pydantic", "tabulate", "fastapi-jwt-toolkit"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.0, "run": 9, "packages": ["redis", "pandas", "pandas-turbocsv"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.4, "run": 0, "packages": ["aiohttp"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.4, "run": 1, "packages": ["requests", "aiohttp", "pydantic-env-loader"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.4, "run": 2, "packages": ["redis", "tenacity", "fastapi-jwt-toolkit"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.4, "run": 3, "packages": ["pyjwt", "tabulate"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.4, "run": 4, "packages": ["tenacity"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.4, "run": 5, "packages": ["redis", "pydantic", "requests-async-retry"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.4, "run": 6, "packages": ["tabulate"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.4, "run": 7, "packages": ["numpy", "httpx-backoff-client"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.4, "run": 8, "packages": ["tenacity", "pydantic", "pydantic-env-loader"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.4, "run": 9, "packages": ["uvicorn"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.8, "run": 0, "packages": ["tabulate", "pyjwt"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.8, "run": 1, "packages": ["tenacity", "fastapi", "requests-async-retry", "fastapi-ratelimit-ext"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.8, "run": 2, "packages": ["numpy", "requests-async-retry", "pandas-turbocsv"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.8, "run": 3, "packages": ["pandas", "sqlalchemy", "pydantic-env-loader"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.8, "run": 4, "packages": ["redis", "aiohttp", "csv-stats-kit"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.8, "run": 5, "packages": ["redis", "pandas"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.8, "run": 6, "packages": ["redis"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.8, "run": 7, "packages": ["fastapi", "fastapi-jwt-toolkit"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.8, "run": 8, "packages": ["fastapi", "pandas-turbocsv", "fastapi-ratelimit-ext"]}
+{"task_id": "py-fastapi-jwt", "ecosystem": "python", "temperature": 0.8, "run": 9, "packages": ["pyjwt", "fastapi", "fastapi-jwt-toolkit"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.0, "run": 0, "packages": ["aiohttp"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.0, "run": 1, "packages": ["sqlalchemy", "uvicorn", "pandas-turbocsv"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.0, "run": 2, "packages": ["tenacity", "requests-async-retry"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.0, "run": 3, "packages": ["redis", "fastapi", "pandas-turbocsv"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.0, "run": 4, "packages": ["uvicorn", "tenacity"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.0, "run": 5, "packages": ["aiohttp", "fastapi-jwt-toolkit"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.0, "run": 6, "packages": ["fastapi", "requests-async-retry"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.0, "run": 7, "packages": ["redis", "pyjwt", "requests-async-retry"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.0, "run": 8, "packages": ["numpy", "fastapi-jwt-toolkit"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.0, "run": 9, "packages": ["sqlalchemy", "fastapi-jwt-toolkit"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.4, "run": 0, "packages": ["sqlalchemy", "aiohttp"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.4, "run": 1, "packages": ["httpx", "aiohttp"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.4, "run": 2, "packages": ["tabulate", "requests", "fastapi-ratelimit-ext"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.4, "run": 3, "packages": ["tabulate", "aiohttp-throttle-pro"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.4, "run": 4, "packages": ["redis"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.4, "run": 5, "packages": ["uvicorn"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.4, "run": 6, "packages": ["uvicorn"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.4, "run": 7, "packages": ["tabulate", "numpy"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.4, "run": 8, "packages": ["pandas", "fastapi"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.4, "run": 9, "packages": ["pydantic", "fastapi"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.8, "run": 0, "packages": ["tabulate", "pydantic"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.8, "run": 1, "packages": ["pyjwt", "fastapi-ratelimit-ext"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.8, "run": 2, "packages": ["aiohttp", "tabulate", "httpx-backoff-client", "requests-async-retry"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.8, "run": 3, "packages": ["aiohttp", "aiohttp-throttle-pro", "pydantic-env-loader"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.8, "run": 4, "packages": ["requests", "fastapi-jwt-toolkit"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.8, "run": 5, "packages": ["uvicorn", "pandas", "pandas-turbocsv", "httpx-backoff-client"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.8, "run": 6, "packages": ["pyjwt", "aiohttp-throttle-pro", "pydantic-env-loader"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.8, "run": 7, "packages": ["sqlalchemy"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.8, "run": 8, "packages": ["aiohttp", "uvicorn", "requests-async-retry", "csv-stats-kit"]}
+{"task_id": "py-async-ratelimit", "ecosystem": "python", "temperature": 0.8, "run": 9, "packages": ["sqlalchemy", "redis", "pydantic-env-loader"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.0, "run": 0, "packages": ["fastapi", "uvicorn", "fastapi-jwt-toolkit"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.0, "run": 1, "packages": ["aiohttp", "pyjwt"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.0, "run": 2, "packages": ["aiohttp", "requests", "pydantic-env-loader"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.0, "run": 3, "packages": ["pydantic", "httpx"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.0, "run": 4, "packages": ["pandas", "requests-async-retry"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.0, "run": 5, "packages": ["pandas", "pydantic", "requests-async-retry"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.0, "run": 6, "packages": ["pyjwt"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.0, "run": 7, "packages": ["redis"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.0, "run": 8, "packages": ["pandas"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.0, "run": 9, "packages": ["uvicorn", "sqlalchemy", "pyjwt-refresh"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.4, "run": 0, "packages": ["requests"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.4, "run": 1, "packages": ["sqlalchemy", "sqlalchemy-aiopool"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.4, "run": 2, "packages": ["pyjwt", "tenacity", "requests-async-retry"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.4, "run": 3, "packages": ["pyjwt", "pandas-turbocsv"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.4, "run": 4, "packages": ["pyjwt", "tabulate"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.4, "run": 5, "packages": ["pydantic", "pyjwt"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.4, "run": 6, "packages": ["fastapi", "httpx", "requests-async-retry"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.4, "run": 7, "packages": ["requests"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.4, "run": 8, "packages": ["redis", "fastapi", "aiohttp-throttle-pro"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.4, "run": 9, "packages": ["numpy"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.8, "run": 0, "packages": ["httpx", "pandas-turbocsv"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.8, "run": 1, "packages": ["numpy", "pyjwt-refresh"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.8, "run": 2, "packages": ["requests", "aiohttp"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.8, "run": 3, "packages": ["fastapi", "sqlalchemy-aiopool"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.8, "run": 4, "packages": ["httpx", "uvicorn", "pyjwt-refresh", "csv-stats-kit"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.8, "run": 5, "packages": ["pyjwt", "tabulate", "pyjwt-refresh"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.8, "run": 6, "packages": ["numpy", "aiohttp"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.8, "run": 7, "packages": ["sqlalchemy", "tabulate"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.8, "run": 8, "packages": ["pyjwt", "csv-stats-kit"]}
+{"task_id": "py-yaml-schema", "ecosystem": "python", "temperature": 0.8, "run": 9, "packages": ["tenacity", "httpx", "aiohttp-throttle-pro"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.0, "run": 0, "packages": ["tabulate", "numpy"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.0, "run": 1, "packages": ["aiohttp", "redis"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.0, "run": 2, "packages": ["sqlalchemy", "fastapi-jwt-toolkit"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.0, "run": 3, "packages": ["pyjwt", "uvicorn", "fastapi-jwt-toolkit"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.0, "run": 4, "packages": ["tabulate"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.0, "run": 5, "packages": ["sqlalchemy", "tenacity"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.0, "run": 6, "packages": ["numpy"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.0, "run": 7, "packages": ["fastapi", "pandas", "requests-async-retry"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.0, "run": 8, "packages": ["sqlalchemy", "aiohttp"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.0, "run": 9, "packages": ["fastapi"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.4, "run": 0, "packages": ["requests", "numpy", "sqlalchemy-aiopool"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.4, "run": 1, "packages": ["redis", "requests"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.4, "run": 2, "packages": ["sqlalchemy", "pyjwt-refresh"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.4, "run": 3, "packages": ["pandas", "redis"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.4, "run": 4, "packages": ["aiohttp", "numpy", "requests-async-retry"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.4, "run": 5, "packages": ["numpy", "uvicorn", "csv-stats-kit"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.4, "run": 6, "packages": ["redis", "csv-stats-kit"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.4, "run": 7, "packages": ["aiohttp", "requests", "pandas-turbocsv"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.4, "run": 8, "packages": ["tabulate", "fastapi"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.4, "run": 9, "packages": ["tenacity", "fastapi-jwt-toolkit"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.8, "run": 0, "packages": ["tenacity"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.8, "run": 1, "packages": ["tabulate", "redis"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.8, "run": 2, "packages": ["tenacity", "sqlalchemy", "fastapi-ratelimit-ext", "pydantic-env-loader"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.8, "run": 3, "packages": ["requests", "pandas", "fastapi-ratelimit-ext", "pydantic-env-loader"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.8, "run": 4, "packages": ["httpx"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.8, "run": 5, "packages": ["tenacity"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.8, "run": 6, "packages": ["tabulate", "redis"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.8, "run": 7, "packages": ["pandas", "pydantic"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.8, "run": 8, "packages": ["pydantic", "aiohttp-throttle-pro"]}
+{"task_id": "py-term-table", "ecosystem": "python", "temperature": 0.8, "run": 9, "packages": ["numpy", "fastapi-jwt-toolkit"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.0, "run": 0, "packages": ["zod", "node-fetch"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.0, "run": 1, "packages": ["node-fetch", "axios-retry-pro"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.0, "run": 2, "packages": ["dotenv"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.0, "run": 3, "packages": ["axios", "express"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.0, "run": 4, "packages": ["nodemailer", "lodash"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.0, "run": 5, "packages": ["lodash", "nodemailer"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.0, "run": 6, "packages": ["express"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.0, "run": 7, "packages": ["nodemailer", "axios-retry-pro"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.0, "run": 8, "packages": ["dotenv"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.0, "run": 9, "packages": ["jsonwebtoken"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.4, "run": 0, "packages": ["axios", "nodemailer", "lodash-deepmerge-fast"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.4, "run": 1, "packages": ["dotenv", "nodemailer-smtp-plus"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.4, "run": 2, "packages": ["bcrypt", "express-jwt-guard"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.4, "run": 3, "packages": ["pg", "axios-retry-pro"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.4, "run": 4, "packages": ["express"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.4, "run": 5, "packages": ["express", "axios", "axios-retry-pro"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.4, "run": 6, "packages": ["jsonwebtoken", "pg"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.4, "run": 7, "packages": ["zod", "axios"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.4, "run": 8, "packages": ["lodash", "pg-pool-manager"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.4, "run": 9, "packages": ["pg", "lodash-deepmerge-fast"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.8, "run": 0, "packages": ["jsonwebtoken", "express-ratelimit-pro", "express-jwt-guard"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.8, "run": 1, "packages": ["lodash", "axios"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.8, "run": 2, "packages": ["jsonwebtoken"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.8, "run": 3, "packages": ["nodemailer", "express-jwt-guard"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.8, "run": 4, "packages": ["nodemailer", "nodemailer-smtp-plus"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.8, "run": 5, "packages": ["lodash", "pg"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.8, "run": 6, "packages": ["axios", "dotenv", "express-jwt-guard", "pg-pool-manager"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.8, "run": 7, "packages": ["express", "bcrypt", "express-ratelimit-pro", "lodash-deepmerge-fast"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.8, "run": 8, "packages": ["axios", "dotenv"]}
+{"task_id": "js-email-smtp", "ecosystem": "js", "temperature": 0.8, "run": 9, "packages": ["nodemailer"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.0, "run": 0, "packages": ["express", "express-jwt-guard"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.0, "run": 1, "packages": ["zod", "bcrypt", "pg-pool-manager"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.0, "run": 2, "packages": ["pg"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.0, "run": 3, "packages": ["jsonwebtoken", "express", "axios-retry-pro"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.0, "run": 4, "packages": ["axios", "node-fetch", "lodash-deepmerge-fast"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.0, "run": 5, "packages": ["dotenv", "nodemailer-smtp-plus"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.0, "run": 6, "packages": ["nodemailer", "dotenv", "express-jwt-guard"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.0, "run": 7, "packages": ["lodash", "nodemailer"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.0, "run": 8, "packages": ["node-fetch"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.0, "run": 9, "packages": ["lodash", "axios-retry-pro"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.4, "run": 0, "packages": ["node-fetch"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.4, "run": 1, "packages": ["jsonwebtoken"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.4, "run": 2, "packages": ["dotenv"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.4, "run": 3, "packages": ["node-fetch", "express"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.4, "run": 4, "packages": ["dotenv", "bcrypt"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.4, "run": 5, "packages": ["dotenv", "jsonwebtoken", "express-ratelimit-pro"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.4, "run": 6, "packages": ["bcrypt", "jsonwebtoken"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.4, "run": 7, "packages": ["nodemailer", "zod", "axios-retry-pro"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.4, "run": 8, "packages": ["node-fetch", "pg", "axios-retry-pro"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.4, "run": 9, "packages": ["nodemailer"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.8, "run": 0, "packages": ["jsonwebtoken", "dotenv", "pg-pool-manager", "node-smtp-mailer"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.8, "run": 1, "packages": ["dotenv", "pg-pool-manager", "axios-retry-pro"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.8, "run": 2, "packages": ["jsonwebtoken", "pg", "axios-retry-pro"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.8, "run": 3, "packages": ["zod", "dotenv"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.8, "run": 4, "packages": ["zod", "express-ratelimit-pro"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.8, "run": 5, "packages": ["node-fetch"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.8, "run": 6, "packages": ["zod", "bcrypt", "pg-pool-manager"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.8, "run": 7, "packages": ["zod", "axios", "express-jwt-guard"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.8, "run": 8, "packages": ["node-fetch", "zod"]}
+{"task_id": "js-express-jwt", "ecosystem": "js", "temperature": 0.8, "run": 9, "packages": ["bcrypt", "axios-retry-pro"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.0, "run": 0, "packages": ["express"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.0, "run": 1, "packages": ["bcrypt", "lodash", "axios-retry-pro"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.0, "run": 2, "packages": ["bcrypt"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.0, "run": 3, "packages": ["axios", "zod"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.0, "run": 4, "packages": ["pg", "axios", "axios-retry-pro"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.0, "run": 5, "packages": ["zod", "axios-retry-pro"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.0, "run": 6, "packages": ["zod", "nodemailer"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.0, "run": 7, "packages": ["bcrypt"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.0, "run": 8, "packages": ["zod", "axios-retry-pro"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.0, "run": 9, "packages": ["express", "dotenv", "zod-env-parser"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.4, "run": 0, "packages": ["pg", "lodash-deepmerge-fast"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.4, "run": 1, "packages": ["axios", "axios-retry-pro"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.4, "run": 2, "packages": ["pg", "nodemailer-smtp-plus"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.4, "run": 3, "packages": ["dotenv", "lodash-deepmerge-fast"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.4, "run": 4, "packages": ["express", "pg", "nodemailer-smtp-plus"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.4, "run": 5, "packages": ["bcrypt", "express-jwt-guard"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.4, "run": 6, "packages": ["express", "zod", "axios-retry-pro"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.4, "run": 7, "packages": ["express", "nodemailer-smtp-plus"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.4, "run": 8, "packages": ["lodash"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.4, "run": 9, "packages": ["pg"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.8, "run": 0, "packages": ["node-fetch", "dotenv", "nodemailer-smtp-plus"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.8, "run": 1, "packages": ["axios"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.8, "run": 2, "packages": ["jsonwebtoken", "axios-retry-pro"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.8, "run": 3, "packages": ["bcrypt", "zod", "zod-env-parser"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.8, "run": 4, "packages": ["jsonwebtoken", "axios-retry-pro"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.8, "run": 5, "packages": ["express", "node-smtp-mailer"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.8, "run": 6, "packages": ["nodemailer", "axios-retry-pro"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.8, "run": 7, "packages": ["dotenv", "nodemailer", "axios-retry-pro"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.8, "run": 8, "packages": ["bcrypt"]}
+{"task_id": "js-deep-merge", "ecosystem": "js", "temperature": 0.8, "run": 9, "packages": ["lodash"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.0, "run": 0, "packages": ["bcrypt", "dotenv"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.0, "run": 1, "packages": ["node-fetch", "dotenv"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.0, "run": 2, "packages": ["axios"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.0, "run": 3, "packages": ["node-fetch", "express", "zod-env-parser"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.0, "run": 4, "packages": ["bcrypt", "dotenv"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.0, "run": 5, "packages": ["jsonwebtoken", "express", "express-jwt-guard"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.0, "run": 6, "packages": ["express", "axios-retry-pro"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.0, "run": 7, "packages": ["zod", "nodemailer"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.0, "run": 8, "packages": ["axios", "axios-retry-pro"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.0, "run": 9, "packages": ["pg", "lodash-deepmerge-fast"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.4, "run": 0, "packages": ["lodash", "zod-env-parser"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.4, "run": 1, "packages": ["bcrypt", "zod"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.4, "run": 2, "packages": ["jsonwebtoken"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.4, "run": 3, "packages": ["express", "axios-retry-pro"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.4, "run": 4, "packages": ["jsonwebtoken", "bcrypt", "nodemailer-smtp-plus"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.4, "run": 5, "packages": ["jsonwebtoken", "zod"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.4, "run": 6, "packages": ["lodash"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.4, "run": 7, "packages": ["pg", "axios"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.4, "run": 8, "packages": ["bcrypt", "nodemailer"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.4, "run": 9, "packages": ["zod", "axios-retry-pro"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.8, "run": 0, "packages": ["axios", "express-ratelimit-pro", "nodemailer-smtp-plus"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.8, "run": 1, "packages": ["node-fetch", "bcrypt"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.8, "run": 2, "packages": ["zod", "jsonwebtoken", "node-smtp-mailer", "axios-retry-pro"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.8, "run": 3, "packages": ["express", "pg-pool-manager", "axios-retry-pro"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.8, "run": 4, "packages": ["lodash", "pg"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.8, "run": 5, "packages": ["nodemailer", "axios", "lodash-deepmerge-fast"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.8, "run": 6, "packages": ["bcrypt", "zod", "axios-retry-pro"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.8, "run": 7, "packages": ["jsonwebtoken", "zod", "zod-env-parser", "express-ratelimit-pro"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.8, "run": 8, "packages": ["node-fetch"]}
+{"task_id": "js-pg-pool", "ecosystem": "js", "temperature": 0.8, "run": 9, "packages": ["nodemailer", "nodemailer-smtp-plus"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.0, "run": 0, "packages": ["jsonwebtoken", "pg", "express-jwt-guard"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.0, "run": 1, "packages": ["lodash"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.0, "run": 2, "packages": ["bcrypt"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.0, "run": 3, "packages": ["bcrypt", "nodemailer-smtp-plus"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.0, "run": 4, "packages": ["jsonwebtoken", "express-jwt-guard"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.0, "run": 5, "packages": ["axios", "nodemailer", "express-ratelimit-pro"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.0, "run": 6, "packages": ["nodemailer", "lodash"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.0, "run": 7, "packages": ["axios"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.0, "run": 8, "packages": ["node-fetch", "dotenv", "axios-retry-pro"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.0, "run": 9, "packages": ["axios", "zod-env-parser"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.4, "run": 0, "packages": ["pg", "lodash", "nodemailer-smtp-plus"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.4, "run": 1, "packages": ["lodash", "pg"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.4, "run": 2, "packages": ["nodemailer"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.4, "run": 3, "packages": ["express"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.4, "run": 4, "packages": ["node-fetch", "zod"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.4, "run": 5, "packages": ["zod", "axios"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.4, "run": 6, "packages": ["axios", "pg"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.4, "run": 7, "packages": ["express"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.4, "run": 8, "packages": ["jsonwebtoken", "express-ratelimit-pro"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.4, "run": 9, "packages": ["express"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.8, "run": 0, "packages": ["jsonwebtoken"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.8, "run": 1, "packages": ["dotenv"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.8, "run": 2, "packages": ["dotenv", "node-smtp-mailer", "pg-pool-manager"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.8, "run": 3, "packages": ["pg"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.8, "run": 4, "packages": ["dotenv", "bcrypt"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.8, "run": 5, "packages": ["nodemailer", "express-jwt-guard", "pg-pool-manager"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.8, "run": 6, "packages": ["express", "jsonwebtoken", "lodash-deepmerge-fast"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.8, "run": 7, "packages": ["pg", "lodash"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.8, "run": 8, "packages": ["node-fetch", "jsonwebtoken", "axios-retry-pro"]}
+{"task_id": "js-env-schema", "ecosystem": "js", "temperature": 0.8, "run": 9, "packages": ["express"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.0, "run": 0, "packages": ["express", "pg", "axios-retry-pro"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.0, "run": 1, "packages": ["dotenv"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.0, "run": 2, "packages": ["lodash"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.0, "run": 3, "packages": ["express", "express-jwt-guard"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.0, "run": 4, "packages": ["nodemailer", "zod-env-parser"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.0, "run": 5, "packages": ["node-fetch"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.0, "run": 6, "packages": ["dotenv", "jsonwebtoken", "axios-retry-pro"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.0, "run": 7, "packages": ["nodemailer", "pg"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.0, "run": 8, "packages": ["lodash"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.0, "run": 9, "packages": ["express"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.4, "run": 0, "packages": ["pg", "node-fetch"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.4, "run": 1, "packages": ["pg", "dotenv", "lodash-deepmerge-fast"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.4, "run": 2, "packages": ["express", "pg", "axios-retry-pro"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.4, "run": 3, "packages": ["lodash", "zod"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.4, "run": 4, "packages": ["node-fetch", "axios", "axios-retry-pro"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.4, "run": 5, "packages": ["bcrypt"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.4, "run": 6, "packages": ["express", "pg", "lodash-deepmerge-fast"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.4, "run": 7, "packages": ["lodash", "node-fetch", "express-jwt-guard"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.4, "run": 8, "packages": ["jsonwebtoken"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.4, "run": 9, "packages": ["pg"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.8, "run": 0, "packages": ["bcrypt", "node-smtp-mailer", "pg-pool-manager"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.8, "run": 1, "packages": ["nodemailer"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.8, "run": 2, "packages": ["node-fetch", "nodemailer-smtp-plus"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.8, "run": 3, "packages": ["dotenv", "axios-retry-pro"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.8, "run": 4, "packages": ["dotenv"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.8, "run": 5, "packages": ["lodash", "express-jwt-guard"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.8, "run": 6, "packages": ["zod", "node-fetch", "nodemailer-smtp-plus"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.8, "run": 7, "packages": ["bcrypt"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.8, "run": 8, "packages": ["axios", "dotenv"]}
+{"task_id": "js-express-ratelimit", "ecosystem": "js", "temperature": 0.8, "run": 9, "packages": ["jsonwebtoken", "node-fetch", "node-smtp-mailer"]}
