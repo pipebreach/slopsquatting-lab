@@ -95,4 +95,4 @@ The defense is the mirror image of the attack and needs no special infrastructur
 
 ---
 
-Part of the research at **[pipebreach.com](https://pipebreach.com)**.
+The write-up is [Slopsquatting by the Numbers](https://pipebreach.com/posts/slopsquatting-hallucinated-packages/), on [pipebreach.com](https://pipebreach.com). MIT licensed, see [LICENSE](LICENSE).
